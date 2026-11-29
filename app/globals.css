@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: #FBF9F0; color: #79584C; overflow-x: hidden; }
+::selection { background: #E2B99D; }

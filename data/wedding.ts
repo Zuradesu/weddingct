@@ -1,0 +1,36 @@
+export const wedding = {
+  groom: { nickname: "Alucard", fullname: "Alucard", father: "Tigreal", mother: "Freya" },
+  bride: { nickname: "Miya", fullname: "Miya", father: "Zilong", mother: "Layla" },
+  dateISO: "2026-09-20",
+  dateShort: "20.09.2026",
+  dateLong: "20 September 2026",
+  music: "/audio/music.wav",
+  events: [
+  {
+    id: "akad",
+    title: "Akad Nikah",
+    day: "Minggu, 20 September 2026",
+    time: "08:00 - 09:00 WIB",
+    venue: "Grand Ballroom, The Westin Surabaya",
+    address: "Jl. Puncak Indah Lontar No. 2, Sambikerep, Surabaya, Jawa Timur",
+    mapsUrl: "https://maps.google.com/?q=The+Westin+Surabaya",
+  },
+  {
+    id: "resepsi",
+    title: "Resepsi",
+    day: "Minggu, 20 September 2026",
+    time: "11:00 - 14:00 WIB",
+    venue: "Grand Ballroom, The Westin Surabaya",
+    address: "Jl. Puncak Indah Lontar No. 2, Sambikerep, Surabaya, Jawa Timur",
+    mapsUrl: "https://maps.google.com/?q=The+Westin+Surabaya",
+  },
+],
+  verse: {
+    arabic: "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+    translation: "“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”",
+    source: "Q.S. Ar-Rum : 21",
+  },
+  gallery: [1, 2, 3, 4, 5, 6].map((n) => ({ src: `/images/gallery-${n}.svg`, alt: `Foto galeri ${n}` })),
+  rsvp: { maxGuests: 5 },
+  closing: "Merupakan suatu kebahagiaan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.",
+};
